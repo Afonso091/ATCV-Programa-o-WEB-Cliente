@@ -59,7 +59,6 @@ h3 { color: var(--cor-acao); font-size: 1.17rem; }
 figcaption { font-size: 0.9rem; }
 time { font-size: 0.9rem; font-weight: 600; color: var(--cor-acao); }
 address { display: inline; font-style: normal; }
-code { color: var(--cor-indigo); }
 
 /* 3. Cards */
 .card {
@@ -119,6 +118,7 @@ caption { caption-side: top; color: inherit; text-align: left; font-weight: bold
 /* 7. Formulário */
 label { display: inline-block; margin-bottom: 4px; font-weight: 600; }
 .form-control, .form-select {
+    
     padding: 10px 12px;
     border: 2px solid var(--cor-borda);
     border-radius: 6px;
@@ -132,9 +132,9 @@ label { display: inline-block; margin-bottom: 4px; font-weight: 600; }
 label.form-check-label { margin-left: 8px; }
 fieldset { min-width: 0; padding: 8px 16px; border: 2px solid var(--cor-borda); border-radius: 6px; background-color: var(--cor-branco); }
 legend { float: none; width: auto; padding: 0 4px; margin: 0; font-size: 1rem; font-weight: 600; }
-/* 8. Mapa: o espaço fica reservado (ratio 4x3) e com cor de fundo até o iframe carregar */
-.mapa { background-color: var(--cor-superficie); border-radius: 12px; }
 iframe { width: 100%; max-width: 100%; height: 300px; border: 0; border-radius: 12px; }
+.mapa-container { aspect-ratio: 4 / 3; min-height: 300px; background-color: var(--cor-superficie); border-radius: 12px; overflow: hidden; }
+.mapa-container iframe { height: 100%; }
 
 /* ---------- Rodapé ---------- */
 footer { background-color: var(--cor-noite); color: var(--cor-branco); padding: 32px 16px; text-align: center; }

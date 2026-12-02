@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Comparação entre Bootstrap, Foundation e W3.CSS: o mesmo card de notícia feito com cada framework, com tabela de tamanho, código e acessibilidade.">
-    <link rel="icon" href="assets/logotipo.webp" type="image/webp">
-    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <title>Comparação de frameworks | ATCV - Taekwondo Costa Verde</title>
@@ -63,7 +64,7 @@
 
         <section>
             <h2>Tabela comparativa</h2>
-            <div class="table-responsive" tabindex="0" role="region" aria-label="Tabela comparativa, deslizável na horizontal">
+            <div class="table-responsive">
                 <table class="table table-striped">
                     <caption>Critérios medidos para o card (Bootstrap 5.3.8, Foundation 6.9.0, W3.CSS 4)</caption>
                     <thead><tr><th scope="col">Critério</th><th scope="col">Bootstrap</th><th scope="col">Foundation</th><th scope="col">W3.CSS</th></tr></thead>
@@ -84,7 +85,7 @@
             <h2>Como medimos</h2>
             <ul>
                 <li><strong>KB:</strong> abrir cada ficheiro de <code>demos</code> sozinho, DevTools, separador Rede, desativar a cache, recarregar e ler a linha do ficheiro <code>.css</code> da framework: <em>Size</em> (transferido, com gzip) e <em>Content</em> (sem compressão). As imagens são iguais nas três e não contam.</li>
-                <li><strong>Linhas de código:</strong> contagem das linhas de cada ficheiro <code>card-*.html</code> (<code>wc -l</code>). Todos têm o mesmo cabeçalho; só muda o card.</li>
+                <li><strong>Linhas de código:</strong> contagem das linhas de cada ficheiro card-*.html</code> (<code>wc -l</code>). Todos têm o mesmo cabeçalho; só muda o card.</li>
                 <li><strong>Documentação, personalização e acessibilidade (1 a 5):</strong> avaliação do grupo. Documentação: exemplos com código, pesquisa e guia de início. Personalização: variáveis CSS, Sass ou só sobreposição de CSS. Acessibilidade: ARIA, foco e teclado nos componentes sem código extra.</li>
             </ul>
             <p>A decisão final está em <a href="docs/decisao-framework.md">docs/decisao-framework.md</a>.</p>
@@ -98,6 +99,6 @@
         <p class="mb-0">&copy; 2026 ATCV - Taekwondo Costa Verde</p>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
 </body>
 </html>
