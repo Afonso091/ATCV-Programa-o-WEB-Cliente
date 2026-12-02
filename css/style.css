@@ -16,7 +16,7 @@
     --bs-primary: #6502AC;
     --bs-primary-rgb: 101, 2, 172;
     --bs-body-color: #27014F;
-    --bs-body-bg: var(--cor-pagina);
+    --bs-body-bg: #f6f0fa;
     --bs-body-line-height: 1.6;
     --bs-font-sans-serif: "Segoe UI", Arial, Helvetica, sans-serif;
 }
@@ -26,7 +26,7 @@ body { overflow-wrap: break-word; }
 img { display: block; max-width: 100%; height: auto; margin: 0 0 16px 0; border-radius: 8px; }
 a { color: var(--cor-acao); }
 a:hover { color: var(--cor-indigo); }
-h1, h2, h3, p, ul, table, figure, fieldset { margin: 0 0 16px 0; }
+h1, h2, h3, p, ul, ol, table, figure, fieldset { margin: 0 0 16px 0; }
 h1, h2, h3 { font-weight: 700; line-height: inherit; }
 section { margin-bottom: 32px; }
 
@@ -59,6 +59,7 @@ h3 { color: var(--cor-acao); font-size: 1.17rem; }
 figcaption { font-size: 0.9rem; }
 time { font-size: 0.9rem; font-weight: 600; color: var(--cor-acao); }
 address { display: inline; font-style: normal; }
+code { color: var(--cor-indigo); }
 
 /* 3. Cards */
 .card {
@@ -131,8 +132,9 @@ label { display: inline-block; margin-bottom: 4px; font-weight: 600; }
 label.form-check-label { margin-left: 8px; }
 fieldset { min-width: 0; padding: 8px 16px; border: 2px solid var(--cor-borda); border-radius: 6px; background-color: var(--cor-branco); }
 legend { float: none; width: auto; padding: 0 4px; margin: 0; font-size: 1rem; font-weight: 600; }
-iframe { width: 100%; max-width: 100%; border: 0; border-radius: 12px; }
-.mapa { background-color: var(--cor-superficie); border-radius: 12px; overflow: hidden; }  /* espaço reservado do mapa (evita saltos de layout) */
+/* 8. Mapa: o espaço fica reservado (ratio 4x3) e com cor de fundo até o iframe carregar */
+.mapa { background-color: var(--cor-superficie); border-radius: 12px; }
+iframe { width: 100%; max-width: 100%; height: 300px; border: 0; border-radius: 12px; }
 
 /* ---------- Rodapé ---------- */
 footer { background-color: var(--cor-noite); color: var(--cor-branco); padding: 32px 16px; text-align: center; }
