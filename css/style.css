@@ -11,6 +11,7 @@
     --cor-pagina: #f6f0fa;
     --cor-verde: #046A38;
     --cor-vermelho: #DA291C;
+    --cor-erro: #B00020;
 
     /* 1. Variáveis do Bootstrap com a paleta ATCV */
     --bs-primary: #6502AC;
@@ -158,6 +159,39 @@ header a:focus, footer a:focus, .navbar-toggler:focus { outline-color: var(--cor
 .skip-link { position: absolute; left: 16px; top: -64px; z-index: 2000; padding: 12px 20px; background-color: var(--cor-branco); color: var(--cor-noite); font-weight: bold; }
 .skip-link:focus { top: 16px; }
 
+/* ---------- 8. Filtro de notícias (botões; ver js/main.js) ---------- */
+.btn-filtro {
+    --bs-btn-color: var(--cor-acao);
+    --bs-btn-bg: var(--cor-branco);
+    --bs-btn-border-color: var(--cor-acao);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--cor-indigo);
+    --bs-btn-hover-border-color: var(--cor-indigo);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--cor-acao);
+    --bs-btn-active-border-color: var(--cor-acao);
+    --bs-btn-border-radius: 8px;
+    --bs-btn-padding-x: 20px;
+    --bs-btn-padding-y: 8px;
+    font-weight: 600;
+}
+
+/* ---------- 9. Validação do formulário (ver js/main.js) ---------- */
+.erro-campo { margin: 4px 0 0 0; color: var(--cor-erro); font-weight: 600; font-size: 0.95rem; }
+.campo-invalido { border-color: var(--cor-erro); }
+.resumo-erros, .mensagem-sucesso {
+    margin-bottom: 24px;
+    padding: 16px;
+    background-color: var(--cor-branco);
+    border: 2px solid var(--cor-erro);
+    border-radius: 8px;
+}
+.resumo-erros ul { margin: 0; padding-left: 20px; }
+.resumo-titulo { margin: 0 0 8px 0; color: var(--cor-erro); font-weight: 700; }
+.mensagem-sucesso { border-color: var(--cor-verde); font-weight: 600; }
+.mensagem-sucesso:empty { display: none; }
+.resumo-erros:focus { outline: 3px solid var(--cor-noite); outline-offset: 2px; }
+
 /* ---------- Responsivo (complementa os breakpoints do Bootstrap) ---------- */
 @media (min-width: 576px) {
     .table > :not(caption) > * > * { padding: 12px 16px; }
@@ -165,8 +199,103 @@ header a:focus, footer a:focus, .navbar-toggler:focus { outline-color: var(--cor
 @media (max-width: 575px) {
     header img { width: 90px; }
 }
+@media (min-width: 768px) {
+    h2 { font-size: 1.75rem; }
+    main.container { padding-top: 40px; padding-bottom: 40px; }
+}
 @media (min-width: 992px) {
     header { padding: 16px 32px; }
     h1 { font-size: 2.5rem; }
     main.container { padding-top: 48px; padding-bottom: 48px; }
 }
+
+/* ---------- 10. Alto contraste (botão no menu; ver js/main.js) ----------
+   Só se aplica quando o <html> tem data-contraste="alto". Fundo preto, texto branco,
+   destaques a amarelo. Fica no fim do ficheiro para sobrepor as regras anteriores. */
+html[data-contraste="alto"] {
+    --cor-noite: #000000;
+    --cor-indigo: #ffff00;
+    --cor-acao: #ffff00;
+    --cor-energia: #ffff00;
+    --cor-borda: #ffffff;
+    --cor-superficie: #1a1a1a;
+    --cor-pagina: #000000;
+    --cor-erro: #ff8a8a;
+    --bs-primary: #ffff00;
+    --bs-primary-rgb: 255, 255, 0;
+    --bs-body-color: #ffffff;
+    --bs-body-bg: #000000;
+    --bs-border-color: #ffffff;
+}
+html[data-contraste="alto"] header,
+html[data-contraste="alto"] footer { background-color: #000000; }
+html[data-contraste="alto"] footer { border-top: 3px solid #ffffff; }
+
+/* Menu */
+html[data-contraste="alto"] .navbar .nav-link:hover,
+html[data-contraste="alto"] .navbar .nav-link.active,
+html[data-contraste="alto"] .navbar .nav-link[aria-pressed="true"] { background-color: #ffff00; color: #000000; }
+
+/* Botões */
+html[data-contraste="alto"] .btn-primary {
+    --bs-btn-color: #000000;
+    --bs-btn-bg: #ffff00;
+    --bs-btn-border-color: #ffff00;
+    --bs-btn-hover-color: #000000;
+    --bs-btn-hover-bg: #ffffff;
+    --bs-btn-hover-border-color: #ffffff;
+    --bs-btn-active-color: #000000;
+    --bs-btn-active-bg: #ffffff;
+    --bs-btn-active-border-color: #ffffff;
+}
+html[data-contraste="alto"] .btn-filtro {
+    --bs-btn-color: #ffff00;
+    --bs-btn-bg: #000000;
+    --bs-btn-border-color: #ffff00;
+    --bs-btn-hover-color: #000000;
+    --bs-btn-hover-bg: #ffff00;
+    --bs-btn-hover-border-color: #ffff00;
+    --bs-btn-active-color: #000000;
+    --bs-btn-active-bg: #ffff00;
+    --bs-btn-active-border-color: #ffff00;
+}
+
+/* Cards, acordeão, tabela e lista */
+html[data-contraste="alto"] .card { --bs-card-bg: #000000; --bs-card-border-color: #ffffff; }
+html[data-contraste="alto"] .accordion {
+    --bs-accordion-bg: #000000;
+    --bs-accordion-color: #ffffff;
+    --bs-accordion-border-color: #ffffff;
+    --bs-accordion-btn-color: #ffffff;
+    --bs-accordion-active-bg: #1a1a1a;
+    --bs-accordion-active-color: #ffff00;
+}
+html[data-contraste="alto"] .table {
+    --bs-table-bg: #000000;
+    --bs-table-color: #ffffff;
+    --bs-table-striped-bg: #1a1a1a;
+    --bs-table-striped-color: #ffffff;
+    --bs-table-hover-bg: #333333;
+    --bs-table-hover-color: #ffffff;
+    --bs-table-border-color: #ffffff;
+}
+html[data-contraste="alto"] .table > thead > tr > th { background-color: #ffff00; color: #000000; }
+html[data-contraste="alto"] .list-group {
+    --bs-list-group-bg: #000000;
+    --bs-list-group-color: #ffffff;
+    --bs-list-group-border-color: #ffffff;
+}
+
+/* Formulários */
+html[data-contraste="alto"] .form-control,
+html[data-contraste="alto"] .form-select { background-color: #000000; color: #ffffff; border-color: #ffffff; }
+html[data-contraste="alto"] fieldset { background-color: #000000; border-color: #ffffff; }
+html[data-contraste="alto"] .form-check-input { background-color: #000000; border-color: #ffffff; }
+html[data-contraste="alto"] .form-check-input:checked { background-color: #000000; border-color: #ffff00; }
+html[data-contraste="alto"] .campo-invalido { border-color: var(--cor-erro); }
+html[data-contraste="alto"] .resumo-erros,
+html[data-contraste="alto"] .mensagem-sucesso { background-color: #000000; color: #ffffff; }
+html[data-contraste="alto"] .mensagem-sucesso { border-color: #66ff66; }
+
+/* Foco sempre visível */
+html[data-contraste="alto"] :focus { outline: 3px solid #ffff00; outline-offset: 2px; box-shadow: none; }
