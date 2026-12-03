@@ -299,3 +299,9 @@ html[data-contraste="alto"] .mensagem-sucesso { border-color: #66ff66; }
 
 /* Foco sempre visível */
 html[data-contraste="alto"] :focus { outline: 3px solid #ffff00; outline-offset: 2px; box-shadow: none; }
+
+
+.iframe-comparacao {
+  height: 420px;
+  border: 1px solid #ccc;
+}
