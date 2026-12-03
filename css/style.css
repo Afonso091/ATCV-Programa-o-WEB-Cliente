@@ -47,7 +47,7 @@ header img { margin: 0 auto;  width: 95px; max-width: 100%; aspect-ratio: 1 / 1;
     --bs-nav-link-color: #fff;
     --bs-nav-link-hover-color: #fff;
 }
-.navbar .nav-link { color: #fff; border-radius: 32px; text-decoration: none; }
+.navbar .nav-link { color: #fff; border-radius: 32px; text-decoration: none; font-size: 20px; }
 .navbar .nav-link:hover { background-color: var(--cor-indigo); color: #fff; }
 .navbar .nav-link.active { font-weight: bold; background-color: var(--cor-acao); color: #fff; }
 
