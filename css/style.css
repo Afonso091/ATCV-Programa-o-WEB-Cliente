@@ -40,7 +40,7 @@ header {
     border-image: linear-gradient(to right, var(--cor-verde) 40%, var(--cor-vermelho) 40%) 1;
 }
 header a { color: var(--cor-branco); }
-header img { margin: 0 auto; max-width: 104px; border-radius: 50%; border: 3px solid var(--cor-branco); }
+header img { margin: 0 auto;  width: 160px; max-width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; border: 3px solid var(--cor-branco); }
 .navbar-nav {
     --bs-nav-link-padding-x: 16px;
     --bs-nav-link-padding-y: 8px;
