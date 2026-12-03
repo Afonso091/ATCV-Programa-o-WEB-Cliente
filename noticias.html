@@ -33,7 +33,16 @@
         <section>
             <h1>Notícias e eventos</h1>
             <p>Fica a par das últimas novidades e eventos do nosso clube.</p>
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"data-lista-noticias>
+            <div class="mb-4" role="group" aria-labelledby="filtro-titulo">
+                <p id="filtro-titulo" class="mb-2 fw-semibold">Filtrar notícias por ano:</p>
+                <div class="d-flex flex-wrap gap-2">
+                    <button type="button" class="btn btn-filtro active" data-filtro="todas" aria-pressed="true">Todas</button>
+                    <button type="button" class="btn btn-filtro" data-filtro="2026" aria-pressed="false">2026</button>
+                    <button type="button" class="btn btn-filtro" data-filtro="2025" aria-pressed="false">2025</button>
+                </div>
+                <p id="filtro-estado" class="mt-2 mb-0" role="status">A mostrar 3 de 3 notícias.</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" data-lista-noticias>
                 <div class="col">
                     <article class="card h-100">
                         <div class="card-body">
