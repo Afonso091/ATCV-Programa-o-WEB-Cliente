@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Artigo sobre o desenvolvimento do site da ATCV - Taekwondo Costa Verde e sobre em que medida o texto alternativo gerado por IA se aproxima do escrito por pessoas.">
+    <link rel="icon" href="assets/logotipo.webp" type="image/png">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Artigo: IA e texto alternativo | ATCV - Taekwondo Costa Verde</title>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-atcv" data-bs-theme="dark" aria-label="Menu principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/logotipo.webp" alt="ATCV - Taekwondo Costa Verde, página inicial" width="64" height="64">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto gap-lg-2"><li class="nav-item"><a class="nav-link" href="index.html">Início</a></li><li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li><li class="nav-item"><a class="nav-link" href="noticias.html">Notícias</a></li><li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li><li class="nav-item"><a class="nav-link" href="inscreve-te.html">Inscreve-te</a></li><li class="nav-item"><a class="nav-link" href="comparacao.html">Comparação</a></li><li class="nav-item"><a class="nav-link active" href="artigo.html" aria-current="page">Artigo</a></li><li class="nav-item"><button type="button" class="nav-link" data-alternar-contraste aria-pressed="false">Alto contraste</button></li></ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="conteudo" class="container py-4 py-lg-5">
+        <article>
+            <div class="artigo-cabecalho">
+                <h1>Artigo: Website ATCV</h1>
+                <p class="artigo-meta">Simão Gomes (a22510476) e Afonso Costa (a22603734)<br>
+                Programação Web-Cliente, Engenharia Informática, ISLA Gaia<br>
+                <time datetime="2026-12">Dezembro de 2026</time></p>
+                <p><a class="btn btn-primary" href="docs/Artigo-ATCV.pdf" download>Descarregar o artigo em PDF (630 KB)</a></p>
+            </div>
+
+            <nav class="card artigo-indice" aria-labelledby="indice-titulo">
+                <div class="card-body">
+                    <h2 id="indice-titulo" class="h5">Neste artigo</h2>
+                    <ol class="mb-0">
+                        <li><a href="#resumo">Resumo</a></li>
+                        <li><a href="#introducao">Introdução</a></li>
+                        <li><a href="#contributos">Contributos da IA</a></li>
+                        <li><a href="#limitacoes">Limitações e riscos</a></li>
+                        <li><a href="#experiencia">Experiência prática</a></li>
+                        <li><a href="#conclusoes">Conclusões</a></li>
+                        <li><a href="#referencias">Referências</a></li>
+                    </ol>
+                </div>
+            </nav>
+
+            <section id="resumo" aria-labelledby="resumo-titulo">
+                <h2 id="resumo-titulo">Resumo</h2>
+                <p>No âmbito da Unidade Curricular de Programação Web-Cliente, serve o presente artigo para apresentar o processo de desenvolvimento para o projeto desta unidade: um website para um Clube de Taekwondo (ATCV).</p>
+                <p>A principal motivação para o desenvolvimento deste espaço web deve-se a uma limitação apresentada pelo Clube ATCV: a ausência de um espaço que permita fácil interação entre os seus clientes e a instituição, tendo em vista que o clube só apresenta redes sociais (Facebook, Instagram, etc.).</p>
+                <p>Para a realização do projeto foram utilizadas tecnologias de HTML, CSS, frameworks e JavaScript, levando também em consideração outras questões, tais como o SEO, a acessibilidade do produto e um design responsivo. O projeto foi desenvolvido e publicado em repositório Git (GitHub Pages), com URL público.</p>
+                <p>Obteve-se, com a conclusão deste projeto, um website que cumpre as principais funções previstas e que consegue atingir os objetivos planeados.</p>
+            </section>
+
+            <section id="introducao" aria-labelledby="introducao-titulo">
+                <h2 id="introducao-titulo">1. Introdução</h2>
+                <p>O clube desportivo ATCV é um clube de Taekwondo que leciona aulas para todas as idades, sejam jovens (ou adultos) sem experiência, até aos já mais experientes.</p>
+                <p>No processo de analisar as diferentes componentes do clube, foi verificado que o mesmo possuía redes sociais, como Instagram e Facebook <a href="#ref-8">[8]</a>. No entanto, foi também possível observar a ausência de um website.</p>
+                <p>Concluiu-se que esta carência pode ser prejudicial para o desempenho do clube, pois pode estar a deixar de atingir público, ou a tornar a experiência de tentar contactar o clube mais complicada para alguns clientes.</p>
+                <p>A principal questão que surgiu para tomarmos a decisão de desenvolver este projeto foi:</p>
+                <blockquote class="artigo-pergunta">
+                    <p class="mb-0">Em que medida o texto alternativo gerado por uma ferramenta de IA se aproxima do redigido por pessoas, em fidelidade, concisão e contexto, nas imagens do sítio de um clube desportivo? <a href="#ref-5">[5]</a> <a href="#ref-6">[6]</a> <a href="#ref-7">[7]</a></p>
+                </blockquote>
+                <p>Na tentativa de corrigir as dificuldades apresentadas anteriormente, e de averiguar uma resposta para a questão orientadora, pretendeu-se o desenvolvimento do seguinte projeto: desenvolver um espaço web acessível para todos <a href="#ref-1">[1]</a> <a href="#ref-2">[2]</a> <a href="#ref-3">[3]</a> <a href="#ref-4">[4]</a> que permita a fácil interação entre os clientes e a instituição, utilizando a Inteligência Artificial como ferramenta.</p>
+                <p>Neste artigo será apresentado conteúdo relativo ao processo de desenvolvimento do website, tais como os contributos da IA (Inteligência Artificial), a experiência prática observada e as dificuldades verificadas.</p>
+            </section>
+
+            <section id="contributos" aria-labelledby="contributos-titulo">
+                <h2 id="contributos-titulo">2. Contributos da IA</h2>
+                <p>A IA que usámos neste trabalho foi o Claude, mais especificamente o Sonnet 5.5.</p>
+                <p>A IA foi usada no início do trabalho para dar ideias de design: pedimos que analisasse sites profissionais, como por exemplo o website da Apple, para ideias de design web em geral, e sites de clubes que se relacionassem mais com o tema principal deste projeto, como o do FC Porto, do SL Benfica e do Sporting CP. Este passo serviu para recolher ideias, muitas das quais não foram usadas e até foram misturadas. Depois também pedimos como recriar uma função de um site dado como exemplo e qual a melhor maneira de a recriar.</p>
+                <p>Para além das funções exercidas no início do trabalho, a IA também foi utilizada para deteção e correção de problemas no código. Muitas vezes, quando existia um erro no código HTML e não o encontrávamos, pedíamos à IA para o localizar e também para ajudar e explicar como o resolver. Basicamente, a IA lê o código colado, aponta os problemas que encontrou, explica-os por palavras simples e sugere a correção. O validador W3C aplica verificações automáticas.</p>
+                <p>Também foi usada para a simplificação de linguagem. Como falado anteriormente, tirámos ideias de outros sites mais profissionais e pedimos para pegar nos nossos textos e dar-lhes um tom mais profissional, com base nos sites dos clubes mencionados.</p>
+            </section>
+
+            <section id="limitacoes" aria-labelledby="limitacoes-titulo">
+                <h2 id="limitacoes-titulo">3. Limitações e riscos</h2>
+                <h3>Erros e alucinações</h3>
+                <p>Um modelo de IA pode produzir respostas que parecem corretas, mas não funcionam na prática, ou omitir aspetos relevantes. Um exemplo concreto ocorreu no formulário do website: o código sugerido pela IA para os botões de opção (<em>radio buttons</em>) funcionava visualmente, mas não permitia a navegação com a tecla Tab, o que o tornava inutilizável para quem não usa rato. Este problema só foi detetado porque o grupo testou o formulário apenas com o teclado, e não porque a IA o tinha assinalado. Todas as funcionalidades devem ser operáveis através do teclado <a href="#ref-1">[1]</a>, pelo que o código, tal como foi gerado, não cumpria este critério. Nós tivemos de corrigir a implementação e voltar a testá-la. Este caso mostra que uma resposta aparentemente completa da IA pode esconder falhas de acessibilidade, e que o código gerado deve ser sempre testado e não apenas copiado.</p>
+                <h3>Privacidade</h3>
+                <p>As fotografias utilizadas no website retratam atletas do clube, alguns deles menores de idade. Submeter estas imagens a uma ferramenta de IA externa implica que os dados saem do controlo do grupo e do clube, nomeadamente quanto ao consentimento dos encarregados de educação e ao direito à imagem. Existe ainda o risco de que as imagens ficassem armazenadas nos servidores do fornecedor ou de serem acedidas indevidamente, o que poderia ter consequências legais para o clube.</p>
+                <h3>Soluções automáticas não garantem conformidade</h3>
+                <p>Nenhuma ferramenta, sozinha, determina se um site cumpre os padrões de acessibilidade <a href="#ref-1">[1]</a> <a href="#ref-2">[2]</a>. A verificação humana é necessária e as ferramentas podem produzir resultados falsos ou enganadores. O mesmo raciocínio aplica-se às sugestões da IA: ajudam, mas não substituem a avaliação do grupo <a href="#ref-7">[7]</a>.</p>
+                <h3>Dependência e aprendizagem</h3>
+                <p>Existe o risco de copiar código sem o compreender. Podemos ver com as listas (<code>&lt;ul&gt;</code> e <code>&lt;li&gt;</code>), em que pedimos explicação em vez de só copiar.</p>
+                <h3>Segurança e qualidade do código</h3>
+                <p>O código gerado pode ser funcional, mas pouco semântico, pouco acessível ou desatualizado (versões de frameworks). Convém testar em vários browsers e dispositivos.</p>
+                <h3>Falta de contexto</h3>
+                <p>A IA não conhece o clube, o público-alvo nem a identidade visual, por isso as sugestões são genéricas e exigem adaptação.</p>
+            </section>
+
+            <section id="experiencia" aria-labelledby="experiencia-titulo">
+                <h2 id="experiencia-titulo">4. Experiência prática</h2>
+
+                <h3>Ferramenta e pedido</h3>
+                <dl class="artigo-dados">
+                    <dt>Ferramenta</dt>
+                    <dd>Claude (Anthropic)</dd>
+                    <dt>Versão/modelo</dt>
+                    <dd>Sonnet 5.5</dd>
+                    <dt>Data de utilização</dt>
+                    <dd>10/2026 e 11/2026</dd>
+                    <dt>Pedido (igual para as 5 imagens)</dt>
+                    <dd>"Faça uma descrição da seguinte imagem."</dd>
+                    <dt>Contexto fornecido à IA</dt>
+                    <dd>Nenhum contexto previamente informado.</dd>
+                </dl>
+
+                <h3>Grelha de avaliação</h3>
+                <p>Cada critério foi classificado de 1 (insuficiente) a 3 (muito bom).</p>
+                <dl class="artigo-dados">
+                    <dt>Fidelidade</dt>
+                    <dd>Descreve corretamente o que está na imagem, sem inventar nem omitir o essencial. 1: erros ou invenções; 2: correto, mas incompleto; 3: correto e completo.</dd>
+                    <dt>Concisão</dt>
+                    <dd>É curto e direto, sem informação redundante (por exemplo, "imagem de…") <a href="#ref-6">[6]</a>. 1: demasiado longo ou vago; 2: aceitável; 3: curto e claro.</dd>
+                    <dt>Contexto</dt>
+                    <dd>Adequa-se à função da imagem na página <a href="#ref-5">[5]</a>. 1: ignora a função; 2: parcialmente adequado; 3: totalmente adequado.</dd>
+                </dl>
+
+                <h3>Resultados</h3>
+                <p>Para cada uma das cinco imagens, apresentam-se o texto alternativo gerado pela IA e o redigido pelo grupo.</p>
+
+                <div class="row row-cols-1 g-4 mb-4">
+                    <div class="col">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Imagem 1: logótipo</h4>
+                                <figure>
+                                    <img src="assets/logotipo.webp" alt="Logótipo da ATCV: letras C e V estilizadas em branco, com a bandeira de Portugal e uma figura a dar um pontapé, sobre fundo roxo" width="128" height="128">
+                                    <figcaption>Ficheiro <code>logotipo.webp</code>, usado como logótipo do clube.</figcaption>
+                                </figure>
+                                <dl class="artigo-alts">
+                                    <dt>Alt da IA</dt>
+                                    <dd>Logótipo do Taekwondo Costa Verde – Portugal: letras C e V estilizadas, uma figura a dar um pontapé e a bandeira de Portugal, sobre fundo roxo.</dd>
+                                    <dt>Alt do grupo</dt>
+                                    <dd>Logótipo do Clube Taekwondo Costa Verde Portugal, apresentado na parte inferior. O logótipo é composto por cores roxas e brancas, apresenta um C e um V que representam o nome do Clube, apresentando também a bandeira de Portugal no centro e uma pessoa a dar um pontapé.</dd>
+                                </dl>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Imagem 2: resultados dos atletas</h4>
+                                <figure>
+                                    <img src="assets/resultados-atletas.webp" alt="Três pessoas sorridentes seguram um cachecol de Portugal num pavilhão de taekwondo com público" width="800" height="394">
+                                    <figcaption>Ficheiro <code>resultados-atletas.webp</code>, usado na secção de resultados.</figcaption>
+                                </figure>
+                                <dl class="artigo-alts">
+                                    <dt>Alt da IA</dt>
+                                    <dd>Três pessoas sorridentes seguram um cachecol de Portugal num pavilhão de taekwondo, nos Jogos Universitários Europeus de Debrecen-Miskolc; uma delas, de equipamento de taekwondo, morde uma medalha.</dd>
+                                    <dt>Alt do grupo</dt>
+                                    <dd>Foto de três pessoas sorridentes a segurar um cachecol de Portugal, num pavilhão de Taekwondo com público, nos Jogos Universitários Europeus de Debrecen-Miskolc. Uma delas apresenta-se com equipamento de Taekwondo, e a morder uma medalha.</dd>
+                                </dl>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Imagem 3: sobre os atletas</h4>
+                                <figure>
+                                    <img src="assets/sobre-atletas.webp" alt="Dois atletas de taekwondo de equipamento branco e cinto preto executam o mesmo movimento em simultâneo, num pavilhão" width="800" height="339">
+                                    <figcaption>Ficheiro <code>sobre-atletas.webp</code>, usado na secção sobre os atletas.</figcaption>
+                                </figure>
+                                <dl class="artigo-alts">
+                                    <dt>Alt da IA</dt>
+                                    <dd>Dois atletas de taekwondo, de equipamento branco e cinto preto, executam em simultâneo o mesmo movimento num tapete azul e vermelho, num pavilhão com a inscrição Rhine-Ruhr 2025.</dd>
+                                    <dt>Alt do grupo</dt>
+                                    <dd>Duas pessoas com equipamento de Taekwondo num pavilhão de Taekwondo a praticar movimentos em simultâneo.</dd>
+                                </dl>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Imagem 4: President's Cup, equipa e treinador</h4>
+                                <figure>
+                                    <img src="assets/noticia-presidents-cup-1.webp" alt="Um homem de casaco verde ao lado de três jovens atletas de equipamento branco e cinto preto, a posar num tapete de competição" width="526" height="526">
+                                    <figcaption>Ficheiro <code>noticia-presidents-cup-1.webp</code>, usado na notícia da President's Cup.</figcaption>
+                                </figure>
+                                <dl class="artigo-alts">
+                                    <dt>Alt da IA</dt>
+                                    <dd>Um homem de casaco verde ao lado de três jovens atletas de taekwondo, de equipamento branco e cinto preto, a posar num tapete de competição com bandeiras ao fundo.</dd>
+                                    <dt>Alt do grupo</dt>
+                                    <dd>Um grupo de quatro pessoas, um homem à esquerda com equipamento verde, mais velho. E outros 3 jovens mais novos, com equipamento branco e preto de taekwondo. Todos posicionados para a fotografia em cima de um pavilhão de Taekwondo.</dd>
+                                </dl>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Imagem 5: President's Cup, no aeroporto</h4>
+                                <figure>
+                                    <img src="assets/noticia-presidents-cup-2.webp" alt="Um homem e três jovens de casacos desportivos a posar no aeroporto, em frente ao painel de partidas" width="526" height="500">
+                                    <figcaption>Ficheiro <code>noticia-presidents-cup-2.webp</code>, usado na notícia da seleção nacional.</figcaption>
+                                </figure>
+                                <dl class="artigo-alts">
+                                    <dt>Alt da IA</dt>
+                                    <dd>Um homem e três jovens de casacos desportivos, a posar no aeroporto do Porto, em frente ao painel de partidas e a relógios com as horas de várias cidades.</dd>
+                                    <dt>Alt do grupo</dt>
+                                    <dd>Um grupo de quatro pessoas num aeroporto, em frente ao painel de partidas, três jovens e um homem, todos a utilizar casacos desportivos.</dd>
+                                </dl>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <h3>Avaliação</h3>
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle text-center">
+                        <caption>Pontuação (de 1 a 3) atribuída ao texto da IA e ao texto do grupo, por imagem e critério</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" rowspan="2" class="align-middle">Imagem</th>
+                                <th scope="colgroup" colspan="2">Fidelidade</th>
+                                <th scope="colgroup" colspan="2">Concisão</th>
+                                <th scope="colgroup" colspan="2">Contexto</th>
+                                <th scope="colgroup" colspan="2">Total</th>
+                            </tr>
+                            <tr>
+                                <th scope="col">IA</th><th scope="col">Grupo</th>
+                                <th scope="col">IA</th><th scope="col">Grupo</th>
+                                <th scope="col">IA</th><th scope="col">Grupo</th>
+                                <th scope="col">IA</th><th scope="col">Grupo</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">1</th><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>9</td><td>8</td></tr>
+                            <tr><th scope="row">2</th><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>9</td><td>8</td></tr>
+                            <tr><th scope="row">3</th><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>9</td><td>8</td></tr>
+                            <tr><th scope="row">4</th><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>9</td><td>8</td></tr>
+                            <tr><th scope="row">5</th><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>9</td><td>8</td></tr>
+                        </tbody>
+                        <tfoot>
+                            <tr class="fw-bold"><th scope="row">Total</th><td>15</td><td>15</td><td>15</td><td>15</td><td>15</td><td>10</td><td>45</td><td>40</td></tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <h3>Comentários gerais</h3>
+                <p>A IA conseguiu descrever com grande precisão as 5 imagens, incluindo até os detalhes mais mínimos e muitas vezes aqueles que passam despercebidos por uma pessoa comum.</p>
+
+                <h3>Análise crítica</h3>
+                <p>De modo geral, a IA revelou-se surpreendentemente fiel na descrição do conteúdo visual, sem ter tido dificuldade em encontrar até os mais pequenos detalhes. Os textos do grupo, por conhecerem o clube e o contexto de cada imagem, foram mais adequados e mais concisos. Estes resultados são consistentes com as nossas expectativas, segundo as quais a qualidade de um texto alternativo depende do contexto em que a imagem é usada <a href="#ref-5">[5]</a> <a href="#ref-6">[6]</a>, algo que um modelo, sem essa informação, dificilmente deduz. Concluímos que a IA é útil como ponto de partida, mas que o texto final deve ser revisto e adaptado pelo grupo <a href="#ref-7">[7]</a>. Como limitação, a amostra é pequena (5 imagens) e a avaliação, feita pelo próprio grupo, é parcialmente subjetiva.</p>
+            </section>
+
+            <section id="conclusoes" aria-labelledby="conclusoes-titulo">
+                <h2 id="conclusoes-titulo">5. Conclusões</h2>
+                <p>O texto alternativo gerado por IA aproxima-se bastante do escrito por pessoas na fidelidade ao que se vê, mas fica mais longe no contexto, e a concisão varia de caso para caso. Na descrição de elementos visíveis, como pessoas, fatos, espaços e cores, a IA costuma ser competente: num estudo com profissionais de apoio à deficiência <a href="#ref-9">[9]</a>, o texto escrito com ajuda de IA foi avaliado como de melhor qualidade do que o escrito só por pessoas, mesmo com algumas imprecisões.</p>
+                <p>O risco está precisamente nessas imprecisões, porque os modelos produzem descrições fluentes, mas ficam aquém dos humanos nos detalhes estruturais essenciais, e as pessoas cegas tendem a confiar nas legendas automáticas e a preencher o que falta. Num clube de taekwondo, é provável que errem em pormenores como a graduação do cinto, o golpe executado ou o texto que aparece na imagem. O contexto é a maior diferença: sem dados de contexto, os modelos geram descrições genéricas, e fornecer contexto escolhido por pessoas melhora de forma significativa a qualidade percebida. No sítio do clube, por exemplo, o logótipo funciona como ligação para a página inicial, e uma IA sem contexto tende a descrever o desenho em vez da sua função. Quanto à concisão, a tendência é descrever tudo o que está na imagem, incluindo o que não interessa, enquanto as pessoas variam entre textos demasiado curtos e outros inconsistentes.</p>
+                <p>Por isso, a IA serve melhor como primeiro rascunho, desde que uma pessoa corrija os erros e acrescente o contexto da página. Como a experiência usa apenas 5 imagens, esta conclusão deve ser confirmada com os resultados da grelha de avaliação e não pode ser generalizada.</p>
+            </section>
+
+            <section id="referencias" aria-labelledby="referencias-titulo">
+                <h2 id="referencias-titulo">6. Referências</h2>
+                <ul class="list-unstyled artigo-referencias">
+                    <li id="ref-1">[1] W3C. <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>. <a href="https://www.w3.org/TR/WCAG22/">https://www.w3.org/TR/WCAG22/</a>. Acedido em 10/2026.</li>
+                    <li id="ref-2">[2] W3C WAI. <em>WCAG 2 Overview</em>. <a href="https://www.w3.org/WAI/standards-guidelines/wcag/">https://www.w3.org/WAI/standards-guidelines/wcag/</a>. Acedido em 10/2026.</li>
+                    <li id="ref-3">[3] Portugal. Decreto-Lei n.º 82/2022, de 6 de dezembro. <em>Diário da República</em>, 1.ª série, n.º 234. <a href="https://data.dre.pt/eli/dec-lei/82/2022/12/06/p/dre/pt/html">https://data.dre.pt/eli/dec-lei/82/2022/12/06/p/dre/pt/html</a>. Acedido em 10/2026.</li>
+                    <li id="ref-4">[4] Portugal. Portaria n.º 220/2023, de 20 de julho. <em>Diário da República</em>, 1.ª série, n.º 140. <a href="https://diariodarepublica.pt/dr/detalhe/portaria/220-2023-215874463">https://diariodarepublica.pt/dr/detalhe/portaria/220-2023-215874463</a>. Acedido em 10/2026.</li>
+                    <li id="ref-5">[5] W3C WAI. <em>An alt Decision Tree (Images Tutorial)</em>. <a href="https://www.w3.org/WAI/tutorials/images/decision-tree/">https://www.w3.org/WAI/tutorials/images/decision-tree/</a>. Acedido em 10/2026.</li>
+                    <li id="ref-6">[6] WebAIM. <em>Alternative Text</em>. <a href="https://webaim.org/techniques/alttext/">https://webaim.org/techniques/alttext/</a>. Acedido em 10/2026.</li>
+                    <li id="ref-7">[7] Wu, S., Wieland, J., Farivar, O., &amp; Schiller, J. (2017). Automatic Alt-text: Computer-generated Image Descriptions for Blind Users on a Social Network Service. In <em>Proceedings of CSCW '17</em> (pp. 1180-1192). ACM. <a href="https://doi.org/10.1145/2998181.2998364">https://doi.org/10.1145/2998181.2998364</a>. Acedido em 10/2026.</li>
+                    <li id="ref-8">[8] ATCV - Taekwondo Costa Verde - Portugal. Página de Facebook. <a href="https://www.facebook.com/tkdcostaverdeportugal/?locale=pt_PT">https://www.facebook.com/tkdcostaverdeportugal/?locale=pt_PT</a>. Acedido em 10/2026.</li>
+                    <li id="ref-9">[9] Raees, M., Iwamoto, Y., Papangelis, K., Heard, J., &amp; Tigwell, G. W. (2026). How University Disability Services Professionals Write Image Descriptions for HCI Figures Using Generative AI. <em>arXiv preprint</em> arXiv:2602.08937. <a href="https://arxiv.org/abs/2602.08937">https://arxiv.org/abs/2602.08937</a>. Acedido em 11/2026.</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <footer class="footer-atcv text-center py-4">
+        <address>Av. Gomes Júnior 284, 4405-750 Vila Nova de Gaia</address>
+        <p>Email: <a href="mailto:treinotkd@icloud.com">treinotkd@icloud.com</a></p>
+        <p><a href="https://www.facebook.com/atcv.costaverde.1">Facebook</a> | <a href="https://www.instagram.com/atcv_tkdcostaverde_por/">Instagram</a></p>
+        <p class="mb-0">&copy; 2026 ATCV - Taekwondo Costa Verde</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
