@@ -305,3 +305,30 @@ html[data-contraste="alto"] :focus { outline: 3px solid #ffff00; outline-offset:
   height: 420px;
   border: 1px solid #ccc;
 }
+
+/* ---------- 11. Página do artigo (artigo.html) ---------- */
+.artigo-cabecalho { margin-bottom: 24px; }
+.artigo-meta { color: var(--cor-noite); }
+.artigo-indice { margin-bottom: 32px; }
+.artigo-indice li a { display: inline-block; padding: 4px 0; }
+.artigo-pergunta { margin: 0 0 16px 0; padding: 16px 20px; background-color: var(--cor-superficie); border-left: 4px solid var(--cor-energia); border-radius: 8px; }
+.artigo-dados { display: grid; grid-template-columns: 1fr; gap: 0; margin-bottom: 24px; }
+.artigo-dados dt { margin-top: 12px; font-weight: 700; color: var(--cor-indigo); }
+.artigo-dados dd { margin: 0; }
+.artigo-alts dt { margin-top: 12px; font-weight: 700; color: var(--cor-indigo); }
+.artigo-alts dd { margin: 0; padding: 8px 12px; background-color: var(--cor-superficie); border-radius: 8px; }
+.artigo-referencias li { margin-bottom: 12px; padding-left: 0; }
+article h3 { margin-top: 24px; }
+article h2 { scroll-margin-top: 16px; }
+.table-responsive:focus { outline: 3px solid var(--cor-noite); outline-offset: 2px; }
+.table tfoot th, .table tfoot td { border-top: 2px solid var(--cor-indigo); }
+@media (min-width: 768px) {
+    .artigo-dados { grid-template-columns: 16rem 1fr; column-gap: 24px; }
+    .artigo-dados dt { margin-top: 12px; }
+    .artigo-dados dd { margin-top: 12px; }
+}
+html[data-contraste="alto"] .artigo-pergunta,
+html[data-contraste="alto"] .artigo-alts dd { background-color: #1a1a1a; border: 1px solid #ffffff; }
+html[data-contraste="alto"] .artigo-pergunta { border-left: 4px solid #ffff00; }
+html[data-contraste="alto"] .table tfoot th,
+html[data-contraste="alto"] .table tfoot td { border-top-color: #ffff00; }
