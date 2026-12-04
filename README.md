@@ -21,7 +21,7 @@ Publicado com GitHub Pages, a partir da branch `main`.
 ## Como correr o projeto
 O sítio é estático, sem servidor, sem base de dados e sem passo de compilação.
  
-1. Descarregar ou clonar o repositório: `git clone https://github.com/Afonso091/ATCV-Programa-o-WEB-Cliente.git`
+1. Descarregar ou clonar o repositório: `git clone https://github.com/Afonso091/ATCV-TKD`
 2. Abrir `index.html` no browser, ou servir a pasta localmente, por exemplo com `python -m http.server` e abrir `http://localhost:8000`.
 3. É preciso ligação à internet, porque o Bootstrap é carregado por CDN.
  
@@ -108,15 +108,3 @@ README.md
 ## Validação e auditoria
 - Validadores do W3C (HTML e CSS): capturas em `docs/validador`.
 - Auditoria de `index.html`, `inscreve-te.html` e `contactos.html` com Lighthouse e axe DevTools, com lista de problemas e plano de correção: `docs/Auditoria - ACTV.pdf`.
- 
-## Entregas
-Cada entrega (E1 a E8) corresponde a uma tag Git deste repositório. A entrega final é a tag `E8`.
- 
-## Contribuição individual
-A preencher por cada elemento do grupo, com as tarefas que fez. O histórico de commits do repositório e os registos `docs/contribuicao-Ek.md` servem de comprovativo.
- 
-| Elemento | Tarefas realizadas |
-|---|---|
-| Afonso Costa (a22603734) | *(a preencher)* |
-| Simão Gomes (a22510476) | *(a preencher)* |
- 
